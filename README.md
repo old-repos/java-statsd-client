@@ -3,6 +3,16 @@ java-statsd-client
 
 A statsd client library implemented in Java.  Allows for Java applications to easily communicate with statsd.
 
+![Maintenance](https://img.shields.io/badge/Maintenance-Unmaintained-lightgrey)
+
+This fork is unmaintained and preserved for historical reference.
+
+Originally forked in 2013 to implement incremental and decremental
+gauge operations in the Java StatsD client.
+
+Upstream: [tim-group/java-statsd-client](https://github.com/tim-group/java-statsd-client)
+
+
 Downloads
 ---------
 The client jar is distributed via maven central, and can be downloaded [here](http://search.maven.org/#search%7Cga%7C1%7Cg%3Acom.timgroup%20a%3Ajava-statsd-client).
